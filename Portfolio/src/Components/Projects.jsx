@@ -1,7 +1,7 @@
 import ProjectCard from "../CardComponents/ProjectCard";
 import Recipe from "../assets/Recipe Website.png";
 import GlasLetsGo from "../assets/GlasLet'sGo.png";
-import Database from "../assets/database.jpg";
+import ADHD from "../assets/ADHD.png";
 
 function Projects() {
   return (
@@ -26,12 +26,12 @@ function Projects() {
           />
 
           <ProjectCard
-            image={Database}
-            title="Academic Institution Database"
-            description="Designed and normalised a relational MySQL database for managing students, courses, enrolments and grades. Built queries, joins and relationships to support efficient reporting while maintaining data integrity."
-            framework="MySQL"
-            featured={false}
-            link="https://github.com/ireoluwa10olowoyo-dot/Academia-Institution"
+            image={ADHD}
+            title="ADHD Scotland – Accessibility Passport"
+            description="Collaborated with a team to develop a web application for ADHD Scotland that enables parents and teachers to create, manage and review personalised accessibility passports. Implemented role-based dashboards, interactive assessments and passport tracking to support communication and improve educational accessibility for children with ADHD."
+            framework="React, JavaScript, Tailwind CSS"
+            featured={true}
+            link="https://github.com/uog-cose/uog-cose-socs-team-project-3-h-2026-sh21"
           />
 
           <ProjectCard

@@ -15,9 +15,11 @@ function Hero(){
         {/* LEFT SIDE */}
         <div>
 
-            <div className="fixed top-0 left-0 w-full z-50 bg-slate-950 text-white">
-              <div className="max-w-1xl mx-auto px-6 h-24 flex items-center justify-between mr-20">
-            <h1 className="mr-90 ml-28  font-bold whitespace-nowrap text-2xl ">Ire's  Portfolio</h1>
+            <div className="fixed top-0 right-0 w-full z-50 bg-slate-950 text-white">
+            <div className="max-w-6xl mx-auto px-8 md:px-10 lg:px-12 h-24 flex items-center gap-1">
+            <h1 className="font-bold whitespace-nowrap text-2xl">
+            Ire's Portfolio
+            </h1>
             
             <NavLink to="/Hero" className={({ isActive }) =>
     `ml-7 transition-all duration-200 ${

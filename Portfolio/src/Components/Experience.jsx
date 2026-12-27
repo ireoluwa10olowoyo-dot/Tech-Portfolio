@@ -1,24 +1,46 @@
 function Experience() {
-  const experiences = [
-    {
-      date: "Jan 2022 - Jan 2022",
-      title: "Coding Tutor",
-      company: "Freelance",
-      location: "Glasgow, Scotland",
-      description:
-        "Taught coding fundamentals using Scratch to beginner students, simplifying technical concepts into engaging and understandable lessons.",
-      skills: ["Scratch", "Teaching", "Communication"],
-    },
-    {
-      date: "Sep 2023 - Sep 2023",
-      title: "Cyber Security Workshop Participant",
-      company: "Science Centre",
-      location: "Glasgow, Scotland",
-      description:
-        "Collaborated in a team-based cybersecurity workshop, solving technical and logic-based security challenges under time pressure.",
-      skills: ["Cybersecurity", "Problem Solving", "Teamwork"],
-    },
-  ];
+ const experiences = [
+  {
+    date: "Oct 2026 - Nov 2026",
+    title: "Work Experience Intern",
+    company: "DTG",
+    location: "Irvine, Scotland",
+    description:
+      "Developed a hospital workforce management application using Mendix Studio Pro, implementing employee management, shift scheduling and staff allocation. Integrated OQL reporting, Java actions and CSV exports while troubleshooting application errors. Earned the Mendix Rapid Developer Certification.",
+    skills: [
+      "Mendix",
+      "Java",
+      "OQL",
+      "Database Design",
+      "Low-Code Development",
+      "Debugging",
+    ],
+  },
+  {
+    date: "Sep 2023 - Sep 2023",
+    title: "Cyber Security Workshop Participant",
+    company: "Science Centre",
+    location: "Glasgow, Scotland",
+    description:
+      "Collaborated with a team to solve cybersecurity challenges and logic-based problems under time pressure, developing analytical thinking, technical problem-solving and teamwork skills.",
+    skills: ["Cybersecurity", "Problem Solving", "Teamwork"],
+  },
+  {
+    date: "Jan 2022 - Feb 2022",
+    title: "Coding Tutor",
+    company: "Freelance",
+    location: "Glasgow, Scotland",
+    description:
+      "Delivered 25 interactive Scratch lessons to five beginner students, teaching programming fundamentals including variables, loops and conditionals. Guided students through five coding projects, encouraging independent problem-solving and creativity.",
+    skills: [
+      "Scratch",
+      "Programming Fundamentals",
+      "Teaching",
+      "Communication",
+      "Leadership",
+    ],
+  },
+];
 
   return (
     <section className="min-h-screen bg-slate-950 px-8 py-20 text-white">
@@ -36,7 +58,7 @@ function Experience() {
           {/* Horizontal Line */}
           <div className="absolute left-0 right-0 top-3 hidden h-0.5 bg-slate-700 md:block"></div>
 
-          <div className="grid gap-10 md:grid-cols-2">
+          <div className="grid gap-10 md:grid-cols-3">
             
             {experiences.map((experience, index) => (
               <div key={index} className="relative">
@@ -54,7 +76,7 @@ function Experience() {
                 {/* Card */}
                 <div
                   className="
-                    h-full
+                    h-125
                     rounded-2xl
                     border border-slate-700
                     bg-slate-800

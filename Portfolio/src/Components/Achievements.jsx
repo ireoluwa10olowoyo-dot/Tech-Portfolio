@@ -36,10 +36,10 @@ function Achievements(){
 
      const AchievementSection = ({ achievements }) => {
     return (
-      <div className="mt-15 ml-70">
+      <div className="mt-15 ml-45">
         
 
-        <div className="grid grid-cols-1 gap-70 md:grid-cols-2 lg:grid-cols-3 ">
+        <div className="grid grid-cols-1 gap-80 md:grid-cols-2 lg:grid-cols-3 ">
           {achievements.map((achievement) => (
             <AchievementCard
               key={achievement.name}

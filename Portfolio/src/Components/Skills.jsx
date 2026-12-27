@@ -46,8 +46,8 @@ function Skills() {
   const SkillSection = ({ title, skills }) => {
     return (
       <div className="mb-10">
-        <div className="mb-4 bg-white py-2 text-center">
-          <h2 className="font-bold text-red-500">
+        <div className="mb-4 bg-slate-900 py-2 text-center">
+          <h2 className="font-bold text-slate-200">
             {title}
           </h2>
         </div>
