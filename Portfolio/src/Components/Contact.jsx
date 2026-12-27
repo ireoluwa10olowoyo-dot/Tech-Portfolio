@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import resume from "../assets/New_Tech_Resume__.pdf"
+import resume from "../assets/Resume.pdf"
 
 function Contact() {
   return (
